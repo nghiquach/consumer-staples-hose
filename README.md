@@ -1,5 +1,7 @@
 # Phân tích hiệu suất sinh lời, rủi ro giá và rủi ro thanh khoản – Ngành Hàng tiêu dùng thiết yếu (HOSE)
-
+---
+Note: Full analysis report and documentation are written in Vietnamese to align with local market context
+---
 > Dự án phân tích dữ liệu mô tả (descriptive analytics) trên 2 năm giao dịch sàn HOSE (21/10/2024 – 16/10/2026), tập trung vào 35 doanh nghiệp nhóm Consumer Staples. **Đây không phải khuyến nghị đầu tư.**
 
 ---
